@@ -29,10 +29,12 @@ Aplikasi web statis katalog layanan *Top Up Game*, *Joki Rank*, dan *Jual Beli A
 ## 🛠️ Cara Menjalankan di Server Lokal
 1. **Clone repositori ini:**
    ```bash
-   git clone https://github.com/bapakarip/brkh-store-ai-uas.git
-   cd brkh_store_uas
-   ## 📸 Dokumentasi Aplikasi
+   git clone
+   [https://github.com/bapakarip/brkh-store-ai-uas.git](https://github.com/bapakarip/brkh-store-ai-uas.git)
+   cd brkh_store_ai_uas
 
+    
+## 📸 Dokumentasi Aplikasi
 ### 1. Rekomendasi Paket Otomatis (Gemini AI)
 ![Demo Rekomendasi AI](assets/demo-ai.png)
 
