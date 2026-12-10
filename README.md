@@ -29,7 +29,7 @@ Aplikasi web statis katalog layanan *Top Up Game*, *Joki Rank*, dan *Jual Beli A
 ## 🛠️ Cara Menjalankan di Server Lokal
 1. **Clone repositori ini:**
    ```bash
-   git clone [https://github.com/bapakarip/brkh_store_uas.git](https://github.com/bapakarip/brkh_store_uas.git)
+   git clone [https://github.com/bapakarip/brkh_store_ai_uas.git](https://github.com/bapakarip/brkh_store_ai_uas.git)
    cd brkh_store_uas
    ## 📸 Dokumentasi Aplikasi
 
